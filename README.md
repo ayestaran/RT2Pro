@@ -24,7 +24,7 @@ Username: teacher - Password: teach123 / Username: student - Password: learn123
 
 ## Final Collaborative Submission
 
-**[Launch Assingnment 4Learn](https://lubiejewskidaniel.github.io/RT2Pro/)**
+**[Launch Final Collaborative 4Learn Submission](https://lubiejewskidaniel.github.io/RT2Pro/)**
 
 The application is hosted on GitHub Pages and can be accessed directly through a web browser. No installation or registration is required.
 
