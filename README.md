@@ -2,15 +2,15 @@
 
 A collaborative MSc Software Engineering project developed for the Responsible Technology 2 (7WCM2028) module at the University of Hertfordshire.
 
-## MVP Application
+## MVP Web Application
 
 **[Launch 4Learn MVP Preview](https://4learn.mvp.red)**
 
-## Wireframe Application
+## Wireframe Web Application
 
 **[Launch 4Learn Wireframe Preview](https://4learn.wireframe.red)**
 
-Both preview applications are hosted on a bespoke Terraform-managed Linux server and can be accessed directly through a web browser. No installation or registration is required; just use the password ***learn123***.
+Both preview web applications are hosted on a bespoke Terraform-managed Linux server and can be accessed directly through a web browser. No installation or registration is required; just use the password ***learn123***.
 
 ## Explore My Alternative 4Learn Online
 
