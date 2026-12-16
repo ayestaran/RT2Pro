@@ -10,7 +10,7 @@ A collaborative MSc Software Engineering project developed for the Responsible T
 
 **[Launch 4Learn Wireframe Preview](https://4learn.wireframe.red)**
 
-The application is hosted on a bespoke Terraform-managed Linux server and can be accessed directly through a web browser. No installation or registration is required; just use the password ***learn123***.
+Both preview applications are hosted on a bespoke Terraform-managed Linux server and can be accessed directly through a web browser. No installation or registration is required; just use the password ***learn123***.
 
 ## Explore My Alternative 4Learn Online
 
@@ -27,7 +27,6 @@ Username: teacher - Password: teach123 / Username: student - Password: learn123
 **[Launch Final Collaborative 4Learn Submission](https://lubiejewskidaniel.github.io/RT2Pro/)**
 
 The application is hosted on GitHub Pages and can be accessed directly through a web browser. No installation or registration is required.
-
 
 4Learn is an educational web application designed to help adults build confidence in using everyday digital technology.
 
