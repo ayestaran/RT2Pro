@@ -28,15 +28,15 @@ In addition to my contributions to the collaborative application, I maintained t
 
 These materials provide further insight into the project's development process, demonstrating how the original design concepts evolved into working implementations and how functionality was reviewed and tested throughout development.
 
-https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_MVP.pdf – Documentation of the working MVP preview environment used for integration, testing and demonstration.
+- [MVP Preview Documentation](https://github.com/ayestaran/RT2Pro/blobWorking MVP environment used for integration, testing and demonstration.
 
-https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_Wireframe.pdf – Supporting evidence of the interactive wireframe and its role in prototyping and refining the application's design.
+- [Wireframe Documentation](https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_Wireframe.pdf) – Interactive wireframe demonstrating the evolution of the original designs and prototypes.
 
-https://github.com/ayestaran/RT2Pro/blob/main/docs/Lighthouse_Desktop.pdf – Desktop performance, accessibility and quality evaluation.
+- [Lighthouse Desktop Report](https://github.com/ayestaran/RT2Pro/blob/main/docs/Lighthouse_Desktop.pdf) – Desktop performance, accessibility and quality evaluation.
 
-https://github.com/ayestaran/RT2Pro/blob/main/docs/Lighthouse_Mobile.pdf – Mobile evaluation covering performance, accessibility and responsive experience.
+- [Lighthouse Mobile Report](https://github.com/ayestaran/RT2Pro/blob/main/docs/Lighthouse_Mobile.pdf) – Mobile performance, accessibility and responsive design evaluation.
 
-https://github.com/ayestaran/RT2Pro/blob/main/docs/Wave.pdf – Supporting accessibility evaluation documentation identifying areas for review and improvement.
+- [WAVE Accessibility Report](https://github.com/ayestaran/RT2Pro/blob/main/docs/Wave.pdf) – Accessibility testing documentation highlighting areas for review and improvement.
 
 Together, these documents provide additional evidence of my involvement in interface design, development environment maintenance, MVP integration and accessibility testing.
 
