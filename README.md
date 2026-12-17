@@ -28,7 +28,7 @@ In addition to my contributions to the collaborative application, I maintained t
 
 These materials provide further insight into the project's development process, demonstrating how the original design concepts evolved into working implementations and how functionality was reviewed and tested throughout development.
 
-- [MVP Preview Documentation](https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_MVP.pdf) MVP environment used for integration, testing and demonstration.
+- [MVP Preview Documentation](https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_MVP.pdf) - MVP environment used for integration, testing and demonstration.
 
 - [Wireframe Documentation](https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_Wireframe.pdf) – Interactive wireframe demonstrating the evolution of the original designs and prototypes.
 
