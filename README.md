@@ -22,6 +22,24 @@ An independently developed version of 4Learn, built upon the original mockups an
 
 Username: teacher - Password: teach123 / Username: student - Password: learn123
 
+Additional Development and Testing Evidence
+
+In addition to my contributions to the collaborative application, I maintained the interactive wireframe and MVP preview environments and preserved supporting documentation covering prototyping, development, integration and accessibility evaluation.
+
+These materials provide further insight into the project's development process, demonstrating how the original design concepts evolved into working implementations and how functionality was reviewed and tested throughout development.
+
+https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_MVP.pdf – Documentation of the working MVP preview environment used for integration, testing and demonstration.
+
+https://github.com/ayestaran/RT2Pro/blob/main/docs/4Learn_Wireframe.pdf – Supporting evidence of the interactive wireframe and its role in prototyping and refining the application's design.
+
+https://github.com/ayestaran/RT2Pro/blob/main/docs/Lighthouse_Desktop.pdf – Desktop performance, accessibility and quality evaluation.
+
+https://github.com/ayestaran/RT2Pro/blob/main/docs/Lighthouse_Mobile.pdf – Mobile evaluation covering performance, accessibility and responsive experience.
+
+https://github.com/ayestaran/RT2Pro/blob/main/docs/Wave.pdf – Supporting accessibility evaluation documentation identifying areas for review and improvement.
+
+Together, these documents provide additional evidence of my involvement in interface design, development environment maintenance, MVP integration and accessibility testing.
+
 ## Final Collaborative Submission
 
 **[Launch Final Collaborative 4Learn Submission](https://lubiejewskidaniel.github.io/RT2Pro/)**
